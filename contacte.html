@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - PowerFit</title>
+    <link rel="stylesheet" href="global.css">
+    <style>
+        .autocenter {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            margin-top: calc(var(--navH) + 20px);
+        }
+        .grid-contact {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 20px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        form button {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--primaryColor);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: var(--secondaryColor);
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 12px;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inici</a>
+        <a href="productes.html">Productes</a>
+        <a href="contacte.html">Contacte</a>
+    </nav>
+
+    <div class="autocenter">
+        <h1>Contacto</h1>
+        <div class="grid-contact">
+            <form>
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <div>
+                <h3>Información de contacto</h3>
+                <p>Dirección: Calle Falsa 123, Ciudad</p>
+                <p>Teléfono: 555-123-456</p>
+                <p>Horario: Lunes a Viernes 8:00 - 20:00</p>
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0190047124793!2d-122.41941538468137!3d37.77492977975901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064dfdf1f93%3A0x6a8b6a2d3c9c3f8f!2sSan%20Francisco!5e0!3m2!1ses!2ses!4v1697320956789!5m2!1ses!2ses" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 PowerFit Gym - contacto@powerfit.com
+    </footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+/* global.css */
+
+/* Variables globales */
+:root {
+    --navH: 64px;
+    --pageMax: 1100px;
+    --primaryColor: #ec8c86;
+    --secondaryColor: #8eabcb;
+    --bgColor: #f2f2f2;
+    --textColor: #333;
+}
+
+/* Reset y tipografía */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bgColor);
+    color: var(--textColor);
+}
+
+/* Menú fijo */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: var(--navH);
+    background: rgba(255,255,255,0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--textColor);
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--primaryColor);
+}
+
+/* Contenedor centrado */
+.autocenter {
+    max-width: var(--pageMax);
+    margin: auto;
+    padding: 0 15px;
+    margin-top: calc(var(--navH) + 20px);
+}
+
+/* Pie de página */
+footer {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
+
+/* Botones */
+button {
+    background-color: var(--primaryColor);
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--secondaryColor);
+}
